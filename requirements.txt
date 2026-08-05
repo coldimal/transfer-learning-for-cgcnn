@@ -1,0 +1,21 @@
+# CGCNN-MOF-Transfer
+# Python 3.10
+# Install PyTorch separately with CUDA support matching your system:
+#   pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+
+# Core dependencies (model training & prediction)
+torch==2.6.0
+pymatgen==2025.10.7
+scikit-learn==1.7.2
+numpy==2.2.6
+pandas==2.3.3
+
+# Visualization & analysis (topology enrichment analysis)
+matplotlib==3.10.9
+seaborn==0.13.2
+openpyxl==3.1.5
+tqdm==4.70.0
+
+# Jupyter (for topology enrichment notebook)
+jupyterlab==4.6.2
+ipython==8.39.0
